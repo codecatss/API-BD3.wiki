@@ -10,11 +10,20 @@ Os requisitos a serem entregues nessa sprint são os equivalentes às User Stori
 ## ✔️ Entregas
 - Sistema de Cadastro de Usuário
 
+https://github.com/codecatss/API-BD3/assets/111530654/7b95d630-bd09-43b7-95f9-f7fbe5aa2de1
+
 
 - Sistema de Cadastro de Cliente
 
 
+https://github.com/codecatss/API-BD3/assets/111530654/564cafd4-9c2e-495e-829e-0205cba57818
+
+
 - Sistema de Cadastro de Centro de Resultado
+
+
+https://github.com/codecatss/API-BD3/assets/111530654/703c47ac-13c4-4573-8e01-a1c76b038077
+
 
 
 - Sistema de Lançamento de Horas
