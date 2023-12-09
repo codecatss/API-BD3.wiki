@@ -1,5 +1,3 @@
-# Manual do usuário
-
 Para garantir o correto funcionamento dessa aplicação, por favor siga as 3 etapas e todos os paços na ordem em que eles aparecem
 
 O projeto aceita os SGBD's Oracle SQL Developer e PostgreSQL, mas espera uma conexão na porta 5432, **porta padrão do PostgreSQL** 
